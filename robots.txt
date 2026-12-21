@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jefffffping.github.io/sitemap.xml
